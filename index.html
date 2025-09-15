@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>דרור ביטון — תיק עבודות צילום</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-neutral-50 text-neutral-900">
+  <!-- מדריך פריסה ל-Vercel בעזרת GitHub -->
+  <!--
+  שלב 1 – פתיחת חשבון GitHub:
+  1. כנס ל-[https://github.com](https://github.com).
+  2. לחץ Sign Up ופתח משתמש חינמי.
+
+  שלב 2 – יצירת ריפו חדש:
+  1. אחרי ההתחברות לחץ על הכפתור הירוק **New**.
+  2. תן שם למשל: `portfolio-site`.
+  3. בחר באופציה Public.
+  4. לחץ Create repository.
+
+  שלב 3 – העלאת הקובץ:
+  1. במסך של הריפו, לחץ על **Add file → Upload files**.
+  2. גרור את הקובץ `index.html` ושמור.
+
+  שלב 4 – חיבור ל-Vercel:
+  1. כנס ל-[https://vercel.com](https://vercel.com) והתחבר.
+  2. לחץ **Add New → Project**.
+  3. בחר את הריפו `portfolio-site` מגיטהאב.
+  4. לחץ Deploy.
+
+  תוך פחות מדקה תקבל כתובת אתר כמו:
+  https://yourname.vercel.app
+  -->
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/70 border-b border-neutral-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-2xl bg-neutral-900 text-white font-bold">DB</span>
+        <div>
+          <p class="text-sm text-neutral-500 leading-none">דרור ביטון</p>
+          <p class="font-semibold leading-tight">צלם</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-4 text-sm md:text-base">
+        <a href="#hero" class="hover:opacity-80 transition">🏠 ראשי</a>
+        <a href="#work" class="hover:opacity-80 transition">📷 תיק עבודות</a>
+        <a href="#about" class="hover:opacity-80 transition">ℹ️ אודות</a>
+        <a href="#contact" class="hover:opacity-80 transition">✉️ צור קשר</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="relative bg-neutral-100">
+    <div class="max-w-4xl mx-auto px-4 py-20 text-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight">דרור ביטון — תיק עבודות צילום</h1>
+      <p class="mt-4 text-neutral-600 md:text-lg">צילום פורטרטים, טבע ומשפחה</p>
+    </div>
+  </section>
+
+  <!-- Work grid -->
+  <section id="work" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center">עבודות נבחרות</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop" class="rounded-2xl object-cover w-full h-full" alt="תמונה 1">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=1600&auto=format&fit=crop" class="rounded-2xl object-cover w-full h-full" alt="תמונה 2">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1600&auto=format&fit=crop" class="rounded-2xl object-cover w-full h-full" alt="תמונה 3">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop" class="rounded-2xl object-cover w-full h-full" alt="תמונה 4">
+      <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?q=80&w=1600&auto=format&fit=crop" class="rounded-2xl object-cover w-full h-full" alt="תמונה 5">
+      <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?q=80&w=1600&auto=format&fit=crop" class="rounded-2xl object-cover w-full h-full" alt="תמונה 6">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-4xl mx-auto px-4 py-16 text-center">
+    <h2 class="text-2xl md:text-3xl font-bold">אודותיי</h2>
+    <p class="text-neutral-700 mt-4 leading-8">
+      אני דרור ביטון, צלם מקצועי עם ניסיון של מעל 8 שנים. מתמקד בצילום פורטרטים, טבע ומשפחה — עם דגש על אותנטיות, דיוק טכני ואיכות גבוהה.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-4xl mx-auto px-4 py-16 text-center">
+    <h2 class="text-2xl md:text-3xl font-bold">צור קשר</h2>
+    <p class="text-neutral-600 mt-2">להזמנות ופרטים נוספים: <a href="mailto:drorbiton55@gmail.com" class="underline">drorbiton55@gmail.com</a></p>
+    <div class="mt-6 flex flex-col items-center gap-4">
+      <a href="mailto:drorbiton55@gmail.com" class="w-12 h-12 flex items-center justify-center rounded-full bg-black text-white">✉️</a>
+      <div class="flex gap-4 mt-4">
+        <a href="https://wa.me/972544412835" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full bg-green-600 text-white">💬</a>
+        <a href="https://instagram.com/drorbiton55" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 text-white">📸</a>
+        <a href="https://www.facebook.com/dror.biton.9/" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full bg-blue-600 text-white">👍</a>
+      </div>
+      <p class="mt-4 text-neutral-700 text-lg">📱 <a href="tel:+972544412835" class="underline">054-441-2835</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-neutral-200">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-neutral-600 flex flex-col md:flex-row items-center justify-between gap-2">
+      <p>© 2025 Dror Biton — כל הזכויות שמורות</p>
+      <div class="flex items-center gap-4">
+        <a href="https://instagram.com/drorbiton55" target="_blank" class="w-10 h-10 flex items-center justify-center rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 text-white">📸</a>
+        <a href="https://www.facebook.com/dror.biton.9/" target="_blank" class="w-10 h-10 flex items-center justify-center rounded-full bg-blue-600 text-white">👍</a>
+        <a href="mailto:drorbiton55@gmail.com" class="w-10 h-10 flex items-center justify-center rounded-full bg-black text-white">✉️</a>
+        <a href="https://wa.me/972544412835" target="_blank" class="w-10 h-10 flex items-center justify-center rounded-full bg-green-600 text-white">💬</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
